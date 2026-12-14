@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 ruby file: '.ruby-version'
 
-gem 'jwe', '~> 1.1.1'
+gem 'jwe', '~> 1.1.2'
 gem 'logger'
 gem 'ostruct'
 gem 'pry'
